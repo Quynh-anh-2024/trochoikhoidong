@@ -1,0 +1,7 @@
+{
+  "name": "Game Học Tập Tiểu Học",
+  "description": "Ứng dụng tạo trò chơi mảnh ghép bí mật tự động cho học sinh tiểu học sử dụng Gemini AI để sinh câu hỏi theo chủ đề.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
